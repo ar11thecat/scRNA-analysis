@@ -14,8 +14,7 @@ A small practice project: quality control, clustering and cell type annotation o
 
 ## Data
 
-[Melanoma Tumor Derived Cells (v1.1)](https://www.10xgenomics.com/datasets/melanoma-tumor-derived-cells-v-1-1-2-standard-4-0-0), a public dataset from 10x Genomics (CC BY 4.0). It is **not included** in this repository. Download the *Feature / cell matrix (filtered)* archive from the
-link above, extract it, and set the `data_dir` path at the top of `analysis.R`.
+[Melanoma Tumor Derived Cells (v1.1)](https://www.10xgenomics.com/datasets/melanoma-tumor-derived-cells-v-1-1-2-standard-4-0-0), a public dataset from 10x Genomics (CC BY 4.0). It is **not included** in this repository.
 
 ## Workflow
 
