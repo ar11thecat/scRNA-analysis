@@ -18,7 +18,7 @@ A small practice project: quality control, clustering and cell type annotation o
 
 ## Workflow
 
-1. **Loading and filtering.** Genes detected in fewer than 10 cells and cells with fewer than 200 genes were dropped, with thresholds chosen from histograms.
+1. **Loading and filtering**: genes detected in fewer than 10 cells and cells with fewer than 200 genes were dropped, with thresholds chosen from histograms.
 2. **Cell QC**: removed cells with fewer than 2000 UMIs and more than 10% mitochondrial reads (a permissive cutoff, as tumor tissue is harder to dissociate), then removed doublets with `scDblFinder`.
 3. **Normalisation and dimensionality reduction**: log-normalisation, 2000 variable genes, scaling, PCA, and UMAP on the first 20 PCs (chosen from the elbow plot).
 4. **Clustering** with the Louvain algorithm, resolution 0.1 gave the most interpretable clusters (6 clusters).
