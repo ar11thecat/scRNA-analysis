@@ -6,11 +6,11 @@
 ▀▀▀▔ ▔▀▀▔ ▀  ▀ ▀  ▀ ▀  ▀    ▔▀▀▔ ▀  ▀ ▔▀▀▔ ▔▀ ▂▀▔█ ▀▀▀▔ ▀ ▀▀▀▔
                                               ▔▀▀▔            
 ```
-<img width="1470" height="735" alt="melanoma scRNA analysis" src="https://github.com/user-attachments/assets/2dbbaf24-417c-451e-a330-780f8f317695" />
-
 # Single-cell RNA-seq analysis of a human melanoma sample
 
 A small practice project: quality control, clustering and cell type annotation of a 10x Genomics scRNA-seq dataset from a human melanoma tumor, using R and Seurat.
+
+<img width="1470" height="735" alt="melanoma scRNA analysis" src="https://github.com/user-attachments/assets/2dbbaf24-417c-451e-a330-780f8f317695" />
 
 ## Data
 
